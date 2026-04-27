@@ -1,7 +1,4 @@
 #!/bin/bash
-i=10
-while [ $i -ge 1 ]
-do
-    echo $i
-    i=$((i-1))
-done
+echo "Current logged-in user: $USER"
+echo "Hostname: $(hostname)"
+echo "Present working directory: $(pwd)"
